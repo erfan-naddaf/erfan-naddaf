@@ -1,0 +1,35 @@
+<svg viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGradDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="90" y1="110" x2="1110" y2="110" stroke="url(#lineGradDark)" stroke-width="2"/>
+
+  <!-- Node 1: Started -->
+  <circle cx="150" cy="110" r="8" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <circle cx="150" cy="110" r="3" fill="#94a3b8"/>
+  <text x="150" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#cbd5e1">Started CE</text>
+  <text x="150" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#64748b">Fundamentals + curiosity</text>
+
+  <!-- Node 2: Frontend -->
+  <circle cx="450" cy="110" r="8" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <circle cx="450" cy="110" r="3" fill="#94a3b8"/>
+  <text x="450" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#cbd5e1">Frontend Dev</text>
+  <text x="450" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#64748b">HTML &#8594; React</text>
+
+  <!-- Node 3: Now (highlighted) -->
+  <circle cx="750" cy="110" r="10" fill="#0f172a" stroke="#2dd4bf" stroke-width="2.5">
+    <animate attributeName="r" values="9;11;9" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="750" cy="110" r="4" fill="#2dd4bf"/>
+  <text x="750" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="16" font-weight="700" fill="#5eead4">Now</text>
+  <text x="750" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#94a3b8">TypeScript + Architecture</text>
+
+  <!-- Node 4: Next -->
+  <circle cx="1050" cy="110" r="8" fill="#0f172a" stroke="#475569" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="1050" y="80" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#94a3b8">Next</text>
+  <text x="1050" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#64748b">Fullstack + Leadership</text>
+</svg>
